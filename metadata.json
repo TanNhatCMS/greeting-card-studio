@@ -1,0 +1,8 @@
+{
+  "name": "Atelier — Greeting Card Studio",
+  "description": "Artisanal letterpress greeting card studio for composing bespoke heartfelt notes and 3:4 botanical cover artwork.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

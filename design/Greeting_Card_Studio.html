@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;family=Plus+Jakarta+Sans:ital,wght@0,300..800;1,300..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "surface-bright": "#fcf9f4", "on-secondary-fixed": "#002116", "on-primary-fixed-variant": "#822801", "background": "#fcf9f4", "primary": "#9f3c16", "secondary-fixed": "#c6ebd9", "tertiary-fixed-dim": "#cfc5b7", "tertiary-container": "#7b7467", "surface": "#fcf9f4", "surface-tint": "#a23e18", "on-tertiary-fixed-variant": "#4c463b", "on-primary": "#ffffff", "secondary": "#446557", "primary-container": "#bf542c", "inverse-surface": "#31302d", "primary-fixed-dim": "#ffb59c", "outline-variant": "#dec0b7", "tertiary-fixed": "#ebe1d2", "inverse-primary": "#ffb59c", "surface-container-lowest": "#ffffff", "surface-container": "#f0ede9", "surface-variant": "#e5e2dd", "on-primary-container": "#fffbff", "primary-fixed": "#ffdbcf", "on-error": "#ffffff", "surface-container-highest": "#e5e2dd", "secondary-container": "#c6ebd9", "on-secondary-fixed-variant": "#2d4d40", "on-secondary": "#ffffff", "error-container": "#ffdad6", "on-error-container": "#93000a", "on-surface-variant": "#57423b", "on-secondary-container": "#4a6b5d", "surface-dim": "#dcdad5", "outline": "#8a726a", "on-tertiary-container": "#fffbff", "inverse-on-surface": "#f3f0eb", "surface-container-low": "#f6f3ee", "error": "#ba1a1a", "on-background": "#1c1c19", "on-tertiary": "#ffffff", "tertiary": "#625b4f", "secondary-fixed-dim": "#abcebe", "on-primary-fixed": "#390c00", "on-surface": "#1c1c19", "surface-container-high": "#ebe8e3", "on-tertiary-fixed": "#201b12" }, "borderRadius": { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" }, "spacing": { "space-md": "1rem", "space-xs": "0.25rem", "gutter": "1.5rem", "space-xl": "2.5rem", "space-sm": "0.5rem", "space-lg": "1.5rem", "gutter-mobile": "1rem", "margin": "2rem", "margin-mobile": "1rem" }, "fontFamily": { "label-sm": ["Plus Jakarta Sans"], "body-lg": ["Plus Jakarta Sans"], "headline-sm": ["Playfair Display"], "display-lg": ["Playfair Display"], "label-md": ["Plus Jakarta Sans"], "title-md": ["Plus Jakarta Sans"], "headline-lg": ["Playfair Display"], "headline-lg-mobile": ["Playfair Display"], "headline-md": ["Playfair Display"], "display-lg-mobile": ["Playfair Display"], "title-lg": ["Plus Jakarta Sans"], "body-md": ["Plus Jakarta Sans"] }, "fontSize": { "label-sm": ["10px", { "lineHeight": "14px", "letterSpacing": "0.08em", "fontWeight": "700" }], "body-lg": ["16px", { "lineHeight": "26px", "letterSpacing": "0.01em", "fontWeight": "400" }], "headline-sm": ["22px", { "lineHeight": "30px", "letterSpacing": "0em", "fontWeight": "500" }], "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "600" }], "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.06em", "fontWeight": "600" }], "title-md": ["16px", { "lineHeight": "24px", "letterSpacing": "0em", "fontWeight": "600" }], "headline-lg": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.015em", "fontWeight": "600" }], "headline-lg-mobile": ["26px", { "lineHeight": "34px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "headline-md": ["28px", { "lineHeight": "36px", "letterSpacing": "0em", "fontWeight": "500" }], "display-lg-mobile": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "title-lg": ["18px", { "lineHeight": "26px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "body-md": ["14px", { "lineHeight": "22px", "letterSpacing": "0.01em", "fontWeight": "400" }] } } } }</script><style>@layer base{html,body{width:100%;margin:0;padding:0;min-height:100%;background-color:#fcf9f4;color:#1c1c19;}body{overscroll-behavior-y:none;-webkit-tap-highlight-color:transparent;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-body-md text-on-surface flex flex-col min-h-screen antialiased selection:bg-secondary-container selection:text-on-secondary-container"><header class="fixed top-0 inset-x-0 z-50 bg-surface/85 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.03)] pt-safe"><div class="h-16 px-gutter-mobile flex items-center justify-between gap-space-sm"><div class="flex items-center gap-space-sm min-w-0"><img alt="Greeting Card Studio Atelier Logo" class="h-8 w-auto object-contain flex-shrink-0" src="https://lh3.googleusercontent.com/aida/ALJJyrCCxQOGTcZp8ZsQwjDLo7dsJbhYkQoceNRLhaGJmDzAUZeOVvakK9f7Z1Jot_5KUPC_0LoVftlTyVA1ELIshIQ5CtW_AMrrLv1uQ1D2HU1P7W8z5ILMLA4HMVjf37E-17ZtDNNyiHIJ2W00MANSVj0-qXJ3mLBj3QcgAfbHgp0s4k7TACuRs4WrLCg7nZXi7eUhtYz31DabzNRNuzAkasritsMsImC4zWjusq1YWNg"/><div class="flex flex-col min-w-0"><div class="flex items-center gap-1.5"><span class="font-headline-sm text-headline-sm text-on-surface tracking-tight truncate leading-none">Studio</span><span class="px-1.5 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm uppercase font-semibold tracking-wider">Atelier</span></div><span class="font-label-sm text-label-sm text-on-surface-variant truncate uppercase tracking-widest mt-0.5">Atelier Studio</span></div></div><div class="flex items-center gap-space-sm flex-shrink-0"><div class="inline-flex items-center gap-1 px-2 py-1 rounded-full bg-surface-container-low shadow-[inset_0_0_6px_rgba(223,213,198,0.2)]"><span class="material-symbols-outlined text-secondary text-[14px]">folder_special</span><span class="font-label-sm text-label-sm text-secondary font-bold">12</span></div><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center flex-shrink-0 shadow-[0_2px_6px_rgba(159,60,22,0.25)]"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex flex-col relative w-full pt-16 pb-20 bg-surface flex-grow"><div class="flex flex-col w-full px-margin-mobile space-y-space-lg">
+<!-- Studio Status & Mode Selector -->
+<div class="flex flex-col gap-space-sm pt-space-xs">
+<div class="flex items-center justify-between">
+<div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-surface-container-high text-on-surface-variant">
+<span class="w-1.5 h-1.5 rounded-full bg-primary animate-pulse"></span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider">AI Atelier Engine • Letterpress Edition</span>
+</div>
+<span class="font-label-sm text-label-sm text-secondary font-semibold">Ready</span>
+</div>
+<!-- Mode Segmented Switcher -->
+<div class="grid grid-cols-2 p-1 rounded-full bg-surface-container gap-1 shadow-sm">
+<button class="flex items-center justify-center gap-1.5 py-2 px-3 rounded-full bg-surface-container-lowest shadow-sm text-on-surface font-label-md text-label-md transition-all" id="tabComposer" onclick="switchStudioView('composer')">
+<span class="material-symbols-outlined text-[16px] text-primary">auto_fix_high</span>
+<span>1. Card Composer</span>
+</button>
+<button class="flex items-center justify-center gap-1.5 py-2 px-3 rounded-full text-on-surface-variant font-label-md text-label-md hover:text-on-surface transition-all" id="tabPreview" onclick="switchStudioView('preview')">
+<span class="material-symbols-outlined text-[16px] text-secondary">aspect_ratio</span>
+<span>2. Live 3:4 Preview</span>
+</button>
+</div>
+</div>
+<!-- COMPOSER SECTION -->
+<section class="flex flex-col gap-space-md" id="composerSection">
+<div class="flex flex-col">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Card Atelier &amp; Prompt Engine</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Tailor sentiment, occasion, and bespoke cover motifs.</p>
+</div>
+<!-- Occasion Selector -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Occasion</label>
+<div class="flex gap-2 overflow-x-auto pb-1 -mx-margin-mobile px-margin-mobile">
+<button class="flex-shrink-0 px-4 py-2 rounded-full bg-primary text-on-primary font-label-md text-label-md shadow-sm transition-transform active:scale-95">
+          Birthday
+        </button>
+<button class="flex-shrink-0 px-4 py-2 rounded-full bg-surface-container text-on-surface font-label-md text-label-md hover:bg-surface-variant active:scale-95">
+          Thank You
+        </button>
+<button class="flex-shrink-0 px-4 py-2 rounded-full bg-surface-container text-on-surface font-label-md text-label-md hover:bg-surface-variant active:scale-95">
+          Congrats
+        </button>
+<button class="flex-shrink-0 px-4 py-2 rounded-full bg-surface-container text-on-surface font-label-md text-label-md hover:bg-surface-variant active:scale-95">
+          New Home
+        </button>
+<button class="flex-shrink-0 px-4 py-2 rounded-full bg-surface-container text-on-surface font-label-md text-label-md hover:bg-surface-variant active:scale-95">
+          Get Well
+        </button>
+</div>
+</div>
+<!-- Tone Chips -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Sentiment Tone</label>
+<div class="flex gap-2">
+<button class="flex-1 py-1.5 px-3 rounded-full bg-surface-container text-on-surface font-label-md text-label-md flex items-center justify-center gap-1.5">
+<span class="w-1.5 h-1.5 rounded-full bg-outline"></span>
+<span>Warm</span>
+</button>
+<button class="flex-1 py-1.5 px-3 rounded-full bg-surface-container text-on-surface font-label-md text-label-md flex items-center justify-center gap-1.5">
+<span class="w-1.5 h-1.5 rounded-full bg-outline"></span>
+<span>Witty</span>
+</button>
+<button class="flex-1 py-1.5 px-3 rounded-full bg-secondary text-on-secondary font-label-md text-label-md flex items-center justify-center gap-1.5 shadow-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary-fixed"></span>
+<span>Poetic</span>
+</button>
+</div>
+</div>
+<!-- Recipient & Sender Input Group -->
+<div class="grid grid-cols-2 gap-2.5">
+<div class="flex flex-col gap-1">
+<label class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Recipient</label>
+<div class="bg-surface-container-lowest rounded-xl p-2.5 shadow-sm flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-tertiary">person</span>
+<input class="w-full bg-transparent font-body-md text-body-md text-on-surface focus:outline-none placeholder-tertiary" placeholder="Name" type="text" value="Clara Vance"/>
+</div>
+</div>
+<div class="flex flex-col gap-1">
+<label class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Sender</label>
+<div class="bg-surface-container-lowest rounded-xl p-2.5 shadow-sm flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-tertiary">favorite</span>
+<input class="w-full bg-transparent font-body-md text-body-md text-on-surface focus:outline-none placeholder-tertiary" placeholder="Your name" type="text" value="Julian"/>
+</div>
+</div>
+</div>
+<!-- Personal Memories / Note Prompt -->
+<div class="flex flex-col gap-1">
+<div class="flex items-center justify-between">
+<label class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Personal Anecdotes &amp; Memories</label>
+<span class="font-label-sm text-label-sm text-tertiary">AI Assisted</span>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-3 shadow-sm flex flex-col gap-2">
+<textarea class="w-full bg-transparent font-body-md text-body-md text-on-surface focus:outline-none resize-none" placeholder="Share a few cherished moments..." rows="3">Thinking of your sunlit garden terrace, your radiant laugh, and celebrating every single bloom in this new chapter.</textarea>
+<div class="flex items-center justify-between pt-1">
+<div class="flex items-center gap-1 text-tertiary font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px]">history_edu</span>
+<span>Hand-lettered format</span>
+</div>
+<button class="font-label-sm text-label-sm text-primary font-bold hover:underline flex items-center gap-0.5">
+<span class="material-symbols-outlined text-[14px]">refresh</span>
+<span>Regenerate text</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Visual Art Seed Selector -->
+<div class="flex flex-col gap-1">
+<label class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Art Motif Seed</label>
+<div class="bg-surface-container-low rounded-xl p-3 shadow-sm flex items-center justify-between">
+<div class="flex items-center gap-2.5 min-w-0">
+<div class="w-9 h-9 rounded-lg bg-surface-container flex items-center justify-center flex-shrink-0 text-primary">
+<span class="material-symbols-outlined text-[20px]">local_florist</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-title-md text-title-md text-on-surface truncate">Wild Poppies &amp; Sage Foliage</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Botanical Gouache with Gold Foil Trim</span>
+</div>
+</div>
+<button class="p-1.5 rounded-full hover:bg-surface-container text-on-surface-variant">
+<span class="material-symbols-outlined text-[20px]">tune</span>
+</button>
+</div>
+</div>
+<!-- Primary Generate Button -->
+<button class="w-full py-3.5 px-6 rounded-full bg-primary text-on-primary font-title-md text-title-md shadow-md hover:bg-primary-container active:scale-[0.99] transition-all flex items-center justify-center gap-2" onclick="simulateGeneration()">
+<span class="material-symbols-outlined text-[20px]">spark</span>
+<span>Generate Bespoke Card</span>
+<span class="px-1.5 py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm uppercase tracking-wider ml-1">⌘ + ↵</span>
+</button>
+</section>
+<!-- LIVE 3:4 CARD STAGE (THE PREVIEW) -->
+<section class="flex flex-col gap-space-md pb-space-lg" id="previewSection">
+<!-- Stage Header -->
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[20px]">check_circle</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Physical Plinth Mockup</h3>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-bold">3:4 Ratio</span>
+</div>
+<!-- The 3:4 Physical Greeting Card Canvas Container -->
+<div class="relative w-full mx-auto max-w-[340px] flex flex-col rounded-2xl bg-surface-container-lowest p-4 shadow-xl transition-all duration-300">
+<!-- Tactile Deckle Edge & Paper Framing Accent -->
+<div class="relative w-full aspect-[3/4] rounded-xl overflow-hidden shadow-inner bg-surface-bright flex flex-col justify-between p-4">
+<!-- Subtle Botanical Foil Artwork Header -->
+<div class="relative w-full h-[60%] rounded-lg overflow-hidden flex items-center justify-center">
+<img class="w-full h-full object-cover rounded-lg" data-alt="An artisanal watercolor greeting card front illustration of wild terracotta poppies, eucalyptus sprigs, and botanical branches. Delicate gold foil outlines shimmer on rich textured cream deckle edge cotton paper with soft warm morning lighting, fine letterpress stationery aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDddBTTJChyZ0jT8Vo7w7LwHRqxA1INVN3zJKD468rGO_AY12QPi5fRdYFPkvWG3rLBSdpmFDTpklUsAqHWb88h-fzTV8-iMogBNTVkXsn1kChqi_xUqq_ReQ_TwOJ0mSFFLjxpNp__KvYF_Pk7QS00l2ESER0URILxcOssZAZ_hElwRGok5-9uHExPA-z_6n90gg0aGS1dRfwK4sa9xxrrdgUMfDAn4IK3DV9fplk"/>
+<!-- Soft Paper Grain Gradient Overlay -->
+<div class="absolute inset-0 bg-gradient-to-t from-surface-bright via-transparent to-transparent opacity-80 pointer-events-none"></div>
+<!-- Foil Accent Stamp -->
+<div class="absolute top-2.5 right-2.5 px-2 py-0.5 rounded-full bg-surface-container-lowest/90 backdrop-blur-sm text-primary font-label-sm text-label-sm flex items-center gap-1 shadow-sm">
+<span class="material-symbols-outlined text-[12px]">auto_awesome</span>
+<span>Gold Stamped</span>
+</div>
+</div>
+<!-- Typography / Sentiment Overlay Area -->
+<div class="flex flex-col justify-end pt-2 pb-1 text-center space-y-1.5">
+<p class="font-label-sm text-label-sm tracking-widest uppercase text-tertiary">To Clara Vance</p>
+<h4 class="font-headline-sm text-headline-sm text-on-surface tracking-tight leading-snug">
+            To A Season In Full Bloom
+          </h4>
+<p class="font-headline-md text-body-md italic text-on-surface-variant font-serif line-clamp-2 px-1">
+            “May this coming year unfurl like wild poppies under gentle morning light—delicate, bold, and quiet with joy.”
+          </p>
+<div class="pt-1 flex items-center justify-center gap-2">
+<span class="w-6 h-px bg-surface-variant"></span>
+<span class="font-headline-sm text-label-md italic text-primary">Always yours, Julian</span>
+<span class="w-6 h-px bg-surface-variant"></span>
+</div>
+</div>
+</div>
+<!-- Paper Stock Spec Sheet Pill -->
+<div class="mt-3 py-1.5 px-3 rounded-full bg-surface-container-low text-tertiary flex items-center justify-between text-center">
+<div class="flex items-center gap-1.5 font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px] text-secondary">layers</span>
+<span>300gsm Cotton Stock</span>
+</div>
+<span class="text-tertiary/40">•</span>
+<div class="flex items-center gap-1.5 font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px] text-primary">verified</span>
+<span>Hand-Pressed Foil</span>
+</div>
+</div>
+</div>
+<!-- Quick Preview Toolbar -->
+<div class="grid grid-cols-2 gap-2 mt-1">
+<button class="flex items-center justify-center gap-2 py-2.5 px-4 rounded-full bg-surface-container-lowest text-on-surface font-title-md text-body-md shadow-sm active:bg-surface-container-high transition-colors" onclick="copyCardMessage(this)">
+<span class="material-symbols-outlined text-[18px] text-tertiary">content_copy</span>
+<span id="copyBtnLabel">Copy Message</span>
+</button>
+<button class="flex items-center justify-center gap-2 py-2.5 px-4 rounded-full bg-secondary-container text-on-secondary-container font-title-md text-body-md shadow-sm active:opacity-90 transition-opacity" onclick="triggerDownloadPrompt()">
+<span class="material-symbols-outlined text-[18px]">download</span>
+<span>Export 3:4 Art</span>
+</button>
+</div>
+<!-- Card Customization Secondary Drawer Buttons -->
+<div class="flex items-center justify-between px-2 pt-1">
+<button class="flex items-center gap-1.5 text-on-surface-variant font-label-md text-label-md hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-[16px]">flip</span>
+<span>Flip to Inside Page</span>
+</button>
+<button class="flex items-center gap-1.5 text-on-surface-variant font-label-md text-label-md hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-[16px]">palette</span>
+<span>Switch Foil Finish</span>
+</button>
+</div>
+</section>
+</div>
+<script>
+  function switchStudioView(tab) {
+    const composer = document.getElementById('composerSection');
+    const preview = document.getElementById('previewSection');
+    const tabComposer = document.getElementById('tabComposer');
+    const tabPreview = document.getElementById('tabPreview');
+
+    if (tab === 'composer') {
+      tabComposer.className = "flex items-center justify-center gap-1.5 py-2 px-3 rounded-full bg-surface-container-lowest shadow-sm text-on-surface font-label-md text-label-md transition-all";
+      tabPreview.className = "flex items-center justify-center gap-1.5 py-2 px-3 rounded-full text-on-surface-variant font-label-md text-label-md hover:text-on-surface transition-all";
+      composer.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    } else {
+      tabPreview.className = "flex items-center justify-center gap-1.5 py-2 px-3 rounded-full bg-surface-container-lowest shadow-sm text-on-surface font-label-md text-label-md transition-all";
+      tabComposer.className = "flex items-center justify-center gap-1.5 py-2 px-3 rounded-full text-on-surface-variant font-label-md text-label-md hover:text-on-surface transition-all";
+      preview.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  }
+
+  function simulateGeneration() {
+    const preview = document.getElementById('previewSection');
+    switchStudioView('preview');
+    preview.scrollIntoView({ behavior: 'smooth' });
+  }
+
+  function copyCardMessage(button) {
+    const label = document.getElementById('copyBtnLabel');
+    if (!label) return;
+    const originalText = label.textContent;
+    label.textContent = "Copied to Clipboard!";
+    button.classList.add('text-secondary');
+    setTimeout(() => {
+      label.textContent = originalText;
+      button.classList.remove('text-secondary');
+    }, 2000);
+  }
+
+  function triggerDownloadPrompt() {
+    const btn = event.currentTarget;
+    btn.innerHTML = `<span class="material-symbols-outlined text-[18px] animate-spin">refresh</span><span>Preparing File...</span>`;
+    setTimeout(() => {
+      btn.innerHTML = `<span class="material-symbols-outlined text-[18px]">check</span><span>Saved to Studio</span>`;
+      setTimeout(() => {
+        btn.innerHTML = `<span class="material-symbols-outlined text-[18px]">download</span><span>Export 3:4 Art</span>`;
+      }, 2000);
+    }, 800);
+  }
+</script></main><nav class="fixed bottom-0 inset-x-0 z-50 pb-safe bg-surface/90 backdrop-blur-xl shadow-[0_-2px_12px_rgba(33,30,28,0.04)]" data-active-classes="text-primary font-bold"><div class="flex justify-around items-center h-16 px-space-xs"><a aria-current="page" class="flex flex-col items-center justify-center min-w-[44px] min-h-[44px] px-2 py-1 transition-colors duration-150 text-primary font-bold" data-path="atelier-studio" href="#"><span class="material-symbols-outlined text-[22px]">draw</span><span class="font-label-sm text-label-sm tracking-wide mt-0.5">Studio</span></a><a class="flex flex-col items-center justify-center min-w-[44px] min-h-[44px] px-2 py-1 text-on-surface-variant transition-colors duration-150 hover:text-on-surface" data-path="card-gallery" href="#"><span class="material-symbols-outlined text-[22px]">palette</span><span class="font-label-sm text-label-sm tracking-wide mt-0.5">Gallery</span></a><a class="flex flex-col items-center justify-center min-w-[44px] min-h-[44px] px-2 py-1 text-on-surface-variant transition-colors duration-150 hover:text-on-surface" data-path="saved-creations" href="#"><span class="material-symbols-outlined text-[22px]">bookmark</span><span class="font-label-sm text-label-sm tracking-wide mt-0.5">Saved</span></a><a class="flex flex-col items-center justify-center min-w-[44px] min-h-[44px] px-2 py-1 text-on-surface-variant transition-colors duration-150 hover:text-on-surface" data-path="atelier-settings" href="#"><span class="material-symbols-outlined text-[22px]">tune</span><span class="font-label-sm text-label-sm tracking-wide mt-0.5">Settings</span></a></div></nav></body></html>
